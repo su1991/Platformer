@@ -4,20 +4,32 @@ using UnityEngine;
 
 namespace Cainos.PixelArtTopDown_Basic
 {
+
+   
+
     public class TopDownCharacterController : MonoBehaviour
     {
         public float speed;
 
         private Animator animator;
 
+        Camera cam;
+
         private void Start()
         {
+
+
             animator = GetComponent<Animator>();
+
+            cam = Camera.main;
         }
 
 
         private void Update()
         {
+
+
+
             Vector2 dir = Vector2.zero;
             if (Input.GetKey(KeyCode.A))
             {
@@ -45,6 +57,12 @@ namespace Cainos.PixelArtTopDown_Basic
             animator.SetBool("IsMoving", dir.magnitude > 0);
 
             GetComponent<Rigidbody2D>().linearVelocity = speed * dir;
+        }
+
+
+        public void LateUpdate()
+        {
+            cam.transform.position = new Vector3(transform.position.x, transform.position.y, -10);
         }
     }
 }
