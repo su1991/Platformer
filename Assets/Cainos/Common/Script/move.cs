@@ -29,22 +29,26 @@ public class move : MonoBehaviour
     void Update()
     {
         x = Input.GetAxisRaw("Horizontal");
+        if (Input.GetKeyDown(KeyCode.F))
+        {
+            anim.SetTrigger("Hit");
+        }
 
         isGrounded = Physics2D.OverlapCircle(groundCheck.position, groundRadius, groundLayer);
 
         if (Input.GetButtonDown("Jump") && isGrounded)
         {
-            rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
+            rb.linearVelocity = new Vector2(rb.linearVelocity.y, jumpForce);
         }
 
-        // flip the sprite to face the movement direction
+       
         if (x > 0) sr.flipX = false;
         else if (x < 0) sr.flipX = true;
 
-        // feed the Animator
+       
         anim.SetFloat("speed", Mathf.Abs(x));
-        anim.SetBool("isgrounded", isGrounded);
-        anim.SetFloat("Yvelocity", rb.linearVelocity.y);
+        anim.SetBool("isGrounded", isGrounded);
+        anim.SetFloat("YVelocity", rb.linearVelocity.y);
 
         Debug.Log("Grounded: " + isGrounded);
     }
@@ -59,7 +63,7 @@ public class move : MonoBehaviour
         cam.transform.position = new Vector3(transform.position.x, transform.position.y, -10);
     }
 
-    // call this when the player gets hurt (trap, enemy, etc.)
+   
     public void TakeHit()
     {
         anim.SetTrigger("Hit");

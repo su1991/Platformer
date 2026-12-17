@@ -54,10 +54,18 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Assets\Cainos\Pixel Art Platformer - Village Props\Script\Elevator.cs" />
+    <Compile Include="Assets\enemyhealth.cs" />
+    <Compile Include="Assets\enemyb.cs" />
+    <Compile Include="Assets\health.cs" />
+    <Compile Include="Assets\collectible.cs" />
     <Compile Include="Assets\TutorialInfo\Readme.cs" />
+    <Compile Include="Assets\clampwall.cs" />
+    <Compile Include="Assets\collectingble.cs" />
     <Compile Include="Assets\Cainos\Pixel Art Platformer - Village Props\Script\BoundingPlatform.cs" />
     <Compile Include="Assets\Cainos\Pixel Art Platformer - Village Props\Script\MovingPlatform.cs" />
+    <Compile Include="Assets\shoot.cs" />
     <Compile Include="Assets\Cainos\Common\Script\Utils\SecondOrderDynamics.cs" />
+    <Compile Include="Assets\bullet.cs" />
     <Compile Include="Assets\mive.cs" />
     <Compile Include="Assets\Cainos\Common\Script\Inspector\InspectorEditor.cs" />
     <Compile Include="Assets\Cainos\Pixel Art Platformer - Village Props\Script\Chest.cs" />
