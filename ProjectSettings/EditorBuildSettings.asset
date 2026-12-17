@@ -4,5 +4,8 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
+  m_Scenes:
+  - enabled: 1
+    path: Assets/rtx.unity
+    guid: 0941c4d02b55e854fb814ddbc6cb6061
   m_configObjects: {}

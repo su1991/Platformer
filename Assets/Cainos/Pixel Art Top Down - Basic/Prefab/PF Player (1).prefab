@@ -14,6 +14,8 @@ GameObject:
   - component: {fileID: 4590284459919819419}
   - component: {fileID: 3314096592413903881}
   - component: {fileID: 2162023000950969783}
+  - component: {fileID: -1309381418913179962}
+  - component: {fileID: -7269939462574758795}
   m_Layer: 20
   m_Name: PF Player (1)
   m_TagString: Player
@@ -50,6 +52,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   speed: 3
+  health: 0
 --- !u!212 &842072443557467368
 SpriteRenderer:
   serializedVersion: 3
@@ -205,6 +208,34 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &-1309381418913179962
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 735898542769118175}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 139bbc7f518f7a346b64331f4d4d47e7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  player: {fileID: 0}
+  moveSpeed: 5
+  health: 100
+--- !u!114 &-7269939462574758795
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 735898542769118175}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cacbdc752ecdfc440883dc6141d001e3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  health: 1
 --- !u!1 &4179873001333341844
 GameObject:
   m_ObjectHideFlags: 0

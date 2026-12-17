@@ -11,6 +11,9 @@ namespace Cainos.PixelArtTopDown_Basic
     {
         public float speed;
 
+
+        public float health;
+
         private Animator animator;
 
         Camera cam;
@@ -53,10 +56,22 @@ namespace Cainos.PixelArtTopDown_Basic
                 animator.SetInteger("Direction", 0);
             }
 
+
             dir.Normalize();
             animator.SetBool("IsMoving", dir.magnitude > 0);
 
-            GetComponent<Rigidbody2D>().linearVelocity = speed * dir;
+            if (!Input.GetKey(KeyCode.LeftShift))
+            {
+                GetComponent<Rigidbody2D>().linearVelocity = speed * dir;
+
+            }
+
+            else
+            {
+                GetComponent<Rigidbody2D>().linearVelocity = 3*speed * dir;
+            }
+
+
         }
 
 
