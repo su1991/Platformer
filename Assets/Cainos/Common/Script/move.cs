@@ -1,10 +1,16 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 [RequireComponent(typeof(Rigidbody2D))]
 public class move : MonoBehaviour
 {
     public float speed = 5f;
     public float jumpForce = 12f;
+
+
+    public string gameSceneName = "mainmenu";
+    public GameObject menuPanel;
+    public GameObject settingsPanel;   // optional, can stay empty for now
 
     [Header("Ground check")]
     public Transform groundCheck;
@@ -51,6 +57,12 @@ public class move : MonoBehaviour
         anim.SetFloat("YVelocity", rb.linearVelocity.y);
 
         Debug.Log("Grounded: " + isGrounded);
+
+
+        if(Input.GetKeyDown(KeyCode.Escape))
+        {
+            SceneManager.LoadScene(gameSceneName);
+        }
     }
 
     void FixedUpdate()

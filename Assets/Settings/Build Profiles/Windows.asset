@@ -22,8 +22,29 @@ MonoBehaviour:
   m_OverrideGlobalSceneList: 1
   m_Scenes:
   - m_enabled: 1
+    m_path: Assets/mainmenu.unity
+    m_guid: 68ca18b9fb483514192745fac8e7e995
+  - m_enabled: 1
+    m_path: Assets/platform.unity
+    m_guid: 63c90f51765b90e4087c4586f1c536c9
+  - m_enabled: 1
+    m_path: Assets/Audio.unity
+    m_guid: def29eb3974f7ee41a4cce916fa8a5c8
+  - m_enabled: 1
+    m_path: Assets/Displaysettings.unity
+    m_guid: 67f5760c288a9154994a5caf03719701
+  - m_enabled: 1
     m_path: Assets/Scenes/camerasurvellance.unity
     m_guid: 07fc539def4ccf04481f2287efb1b311
+  - m_enabled: 1
+    m_path: Assets/audiosettings.unity
+    m_guid: 3c3fa2e426b46ac45866f19bba3dbb22
+  - m_enabled: 1
+    m_path: Assets/controlsmenu.unity
+    m_guid: 92e1e8951db0cd542bb37db73e6c1d1b
+  - m_enabled: 1
+    m_path: Assets/Inventory.unity
+    m_guid: fa46c3ac5e4982144acc27e024d94872
   m_HasScriptingDefines: 0
   m_ScriptingDefines: []
   m_PlayerSettingsYaml:

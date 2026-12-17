@@ -23,12 +23,11 @@ public class Collectible : MonoBehaviour
        
         OnCollected?.Invoke(pointValue);
 
-        
-        {
-            AudioSource.PlayClipAtPoint(collectSound, transform.position);
-        }
 
-       
+        ScoreManager.Instance.Add(pointValue);
+
+
+
         Destroy(gameObject);
 
 
